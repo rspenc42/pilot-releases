@@ -1,0 +1,84 @@
+{
+ "version": "1.0",
+ "notes": "Pilot has reached version 1.0. Nothing else is different from 0.1.44.",
+ "apk": "Pilot-TV-1.0.apk",
+ "changes": [
+  {
+   "version": "1.0",
+   "items": [
+    "Pilot has reached version 1.0. Nothing else is different from 0.1.44."
+   ]
+  },
+  {
+   "version": "0.1.44",
+   "items": [
+    "Search and Settings are a magnifying glass and a cog now, on the right side of the bar at the top.",
+    "Sleep timer: while something plays, open its options and pick 30, 60 or 90 minutes. Pilot warns you a minute before it stops, and any button keeps it playing.",
+    "Picture size: Fit, Zoom or Stretch, for pictures with black bars. It is in the options while something plays, and live TV and movies each remember their own.",
+    "Smoother motion: the TV's refresh rate changes to match what is playing, on TVs that can. Some TVs go black for a second when it changes. To turn it off: Settings > Playback > Match the TV to the video.",
+    "New movies and series show up by themselves, without starting Pilot again. The daily update of your provider's lists now runs wherever you are in Pilot, not only in live TV.",
+    "If that update is cut off part-way, your lists stay as they were until the next one finishes.",
+    "Restoring a backup no longer mixes up two playlists whose addresses are almost the same."
+   ]
+  },
+  {
+   "version": "0.1.43",
+   "items": [
+    "Recent channels stay in the right order. A channel you pick moves to the front as soon as its picture starts, where you used to have to stay on it for 10 seconds. One that never plays does not count."
+   ]
+  },
+  {
+   "version": "0.1.42",
+   "items": [
+    "Many episode pictures had their sides and the tops of heads cut off. Those that come from TMDB show whole now, and other tall ones keep their upper part."
+   ]
+  },
+  {
+   "version": "0.1.41",
+   "items": [
+    "A series' page has a full background picture now, a trailer when there is one, and pictures for the episodes. Seasons and episodes have a page of their own.",
+    "Episodes your provider lists without a name, picture or description get them from TMDB when it has them."
+   ]
+  },
+  {
+   "version": "0.1.40",
+   "items": [
+    "Back from a movie or series returns to the poster you picked, however far down the list it is. It used to go to the top of the list."
+   ]
+  },
+  {
+   "version": "0.1.39",
+   "items": [
+    "A new look for a movie's page: its picture fills the whole screen, with a large title and the story over it.",
+    "Better pictures: Pilot looks up the movie you open in TMDB, a movie database, and shows its best picture without writing on it. Movies it is not sure about keep your provider's picture.",
+    "Trailers: one plays without sound in a window on the page when there is one. Move to it and press OK to watch it full screen with sound; Back returns to the page.",
+    "If you would rather start trailers yourself: Settings > Playback > Trailers."
+   ]
+  },
+  {
+   "version": "0.1.36",
+   "items": [
+    "With more than one provider, Movies and Series show which one you are browsing, in a Providers row like the one in live TV. Press OK on it to switch to another provider.",
+    "Hold OK on Favorites in Movies or Series to copy favorites to another provider, or from it. Only titles the other provider also has are copied, and nothing is removed."
+   ]
+  },
+  {
+   "version": "0.1.35",
+   "items": [
+    "Longer guide: many providers list only the next day. Turn on Settings > Live TV > Longer guide and Pilot adds about three more days for the channels a free outside guide also lists, mostly main networks and local stations.",
+    "Your provider's own guide always comes first. The outside guide only fills in the days after it ends.",
+    "It is read every two days, and only when it has changed."
+   ]
+  },
+  {
+   "version": "0.1.34",
+   "items": [
+    "Profiles: each person gets their own favorites, hidden channels, teams, reminders, colors and watch history. Providers are shared.",
+    "The circle beside the clock shows who is watching. Press it to switch, add a profile, or change a name and picture.",
+    "Settings, Profiles chooses how Pilot starts: as whoever watched last, by asking, or always as one profile.",
+    "A profile can be set to ask for the PIN, on a box that has one.",
+    "Backups now carry every profile."
+   ]
+  }
+ ]
+}
