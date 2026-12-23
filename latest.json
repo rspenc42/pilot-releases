@@ -1,0 +1,82 @@
+{
+ "version": "1.0.5",
+ "notes": "\"Other versions\" finds local stations by their call sign, even when your providers write the name differently: \"ABC | ALBUQUERQUE | KOAT\" and \"US : ABC - NM - ALBUQUERQUE (KOAT)\" are now seen as the same channel. Copying favorite channels to another provider goes by the call sign too.",
+ "apk": "Pilot-TV-1.0.5.apk",
+ "changes": [
+  {
+   "version": "1.0.5",
+   "items": [
+    "\"Other versions\" finds local stations by their call sign, even when your providers write the name differently: \"ABC | ALBUQUERQUE | KOAT\" and \"US : ABC - NM - ALBUQUERQUE (KOAT)\" are now seen as the same channel.",
+    "Copying favorite channels to another provider goes by the call sign too."
+   ]
+  },
+  {
+   "version": "1.0.4",
+   "items": [
+    "Name a provider when you add it, on the TV or from your phone, or rename it later: Settings > Providers, choose the provider, then \"Rename\".",
+    "A provider added from a backup no longer takes a name another one already has.",
+    "Settings > Credits lists the libraries Pilot is built with and their licences.",
+    "Pilot has a new logo: two amber blades, climbing like a plane taking off."
+   ]
+  },
+  {
+   "version": "1.0.3",
+   "items": [
+    "Pilot looks for a newer version each time it opens and every few hours while it is on, instead of once a day.",
+    "When there is one, a card says so, with \"Update now\" and \"Later\". It comes up once for each new version, and never over a movie or an episode.",
+    "Until you update, the Settings cog at the top carries a \"!\" mark."
+   ]
+  },
+  {
+   "version": "1.0.2",
+   "items": [
+    "Search looks for movies and series on all your providers at once. With more than one provider, each poster says which provider it is from.",
+    "When a movie or an episode keeps freezing, hold OK (or press Down) while it plays and choose \"Other providers\". Pilot lists your other providers that have the same movie or episode and carries on from the same place. The same choice is offered when something can't be played at all.",
+    "Watch history is shared between providers: what you watch on one is marked on the others that have the same movie or episode, so Continue watching and the next episode are right on all of them. Settings > Watch history turns this off."
+   ]
+  },
+  {
+   "version": "1.0.1",
+   "items": [
+    "Change a provider's login without removing it: Settings > Providers, choose the provider, then \"Change the username or password\". Pilot checks the new login with your provider before saving it, and your channels, favorites and hidden things stay as they are."
+   ]
+  },
+  {
+   "version": "1.0",
+   "items": [
+    "Pilot has reached version 1.0. Nothing else is different from 0.1.44."
+   ]
+  },
+  {
+   "version": "0.1.44",
+   "items": [
+    "Search and Settings are a magnifying glass and a cog now, on the right side of the bar at the top.",
+    "Sleep timer: while something plays, open its options and pick 30, 60 or 90 minutes. Pilot warns you a minute before it stops, and any button keeps it playing.",
+    "Picture size: Fit, Zoom or Stretch, for pictures with black bars. It is in the options while something plays, and live TV and movies each remember their own.",
+    "Smoother motion: the TV's refresh rate changes to match what is playing, on TVs that can. Some TVs go black for a second when it changes. To turn it off: Settings > Playback > Match the TV to the video.",
+    "New movies and series show up by themselves, without starting Pilot again. The daily update of your provider's lists now runs wherever you are in Pilot, not only in live TV.",
+    "If that update is cut off part-way, your lists stay as they were until the next one finishes.",
+    "Restoring a backup no longer mixes up two playlists whose addresses are almost the same."
+   ]
+  },
+  {
+   "version": "0.1.43",
+   "items": [
+    "Recent channels stay in the right order. A channel you pick moves to the front as soon as its picture starts, where you used to have to stay on it for 10 seconds. One that never plays does not count."
+   ]
+  },
+  {
+   "version": "0.1.42",
+   "items": [
+    "Many episode pictures had their sides and the tops of heads cut off. Those that come from TMDB show whole now, and other tall ones keep their upper part."
+   ]
+  },
+  {
+   "version": "0.1.41",
+   "items": [
+    "A series' page has a full background picture now, a trailer when there is one, and pictures for the episodes. Seasons and episodes have a page of their own.",
+    "Episodes your provider lists without a name, picture or description get them from TMDB when it has them."
+   ]
+  }
+ ]
+}
